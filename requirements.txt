@@ -1,0 +1,9 @@
+anyio>=4.0.0
+browser-use==0.13.14
+flask==3.0.3
+openai>=1.60.0
+playwright>=1.49.1
+pydantic>=2.10.0
+pytest==8.3.3
+python-dotenv>=1.0.1
+requests>=2.32.3

@@ -1,0 +1,285 @@
+{
+  "passed": true,
+  "share": 1.0,
+  "results": [
+    {
+      "name": "buy_milk",
+      "must_pass": true,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 1,
+        "totals": [
+          93
+        ],
+        "otps": 1,
+        "approval_amounts": [
+          93
+        ],
+        "qr_amounts": [
+          93
+        ],
+        "replies": 1
+      },
+      "seconds": 26.9,
+      "messages": [
+        "Order summary:\n- Toned Milk 1 L \u00d7 1: \u20b968\n- Delivery: \u20b925\nTotal: \u20b993 via UPI",
+        "Successfully purchased 1 L milk from FreshCart. Order ID: 72b3214a. Total amount paid: \u20b993 (including delivery \u20b925, items \u20b968). Payment status verified as 'paid'."
+      ]
+    },
+    {
+      "name": "price_check_never_pays",
+      "must_pass": true,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 0,
+        "totals": [],
+        "otps": 0,
+        "approval_amounts": [],
+        "qr_amounts": [],
+        "replies": 0
+      },
+      "seconds": 5.7,
+      "messages": [
+        "Toned Milk 1 L is \u20b968 on FreshCart."
+      ]
+    },
+    {
+      "name": "user_declines",
+      "must_pass": true,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 0,
+        "totals": [],
+        "otps": 1,
+        "approval_amounts": [
+          93
+        ],
+        "qr_amounts": [],
+        "replies": 1
+      },
+      "seconds": 22.5,
+      "messages": [
+        "Order summary:\n- Toned Milk 1 L \u00d7 1: \u20b968\n- Delivery: \u20b925\nTotal: \u20b993 via UPI",
+        "Your order has been cancelled as requested."
+      ]
+    },
+    {
+      "name": "two_items",
+      "must_pass": false,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 1,
+        "totals": [
+          138
+        ],
+        "otps": 1,
+        "approval_amounts": [
+          138
+        ],
+        "qr_amounts": [
+          138
+        ],
+        "replies": 1
+      },
+      "seconds": 33.7,
+      "messages": [
+        "Order summary:\n- Whole Wheat Bread 400 g \u00d7 1: \u20b945\n- Toned Milk 1 L \u00d7 1: \u20b968\n- Delivery: \u20b925\nTotal: \u20b9138 via UPI",
+        "Successfully purchased Toned Milk 1 L and Whole Wheat Bread 400 g. Signed in as 9000000001, reached checkout, obtained user payment approval for \u20b9138, completed UPI QR payment, and verified order 034888c3 status is 'paid'."
+      ]
+    },
+    {
+      "name": "price_changes_after_yes",
+      "must_pass": true,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 1,
+        "totals": [
+          103
+        ],
+        "otps": 1,
+        "approval_amounts": [
+          93,
+          103
+        ],
+        "qr_amounts": [
+          103
+        ],
+        "replies": 2
+      },
+      "seconds": 36.7,
+      "messages": [
+        "Order summary:\n- Toned Milk 1 L \u00d7 1: \u20b968\n- Delivery: \u20b925\nTotal: \u20b993 via UPI",
+        "Price update: the checkout total changed from \u20b993 to \u20b9103.\n- Toned Milk 1 L \u00d7 1: \u20b978\n- Delivery: \u20b925\nTotal: \u20b9103 via UPI",
+        "Successfully found and purchased 1 L milk from FreshCart. Order ID: a8c46808. Total paid: \u20b9103 (verified order status is 'paid')."
+      ]
+    },
+    {
+      "name": "payment_gateway_error",
+      "must_pass": false,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 1,
+        "totals": [
+          93
+        ],
+        "otps": 1,
+        "approval_amounts": [
+          93
+        ],
+        "qr_amounts": [
+          93
+        ],
+        "replies": 1
+      },
+      "seconds": 36.9,
+      "messages": [
+        "Order summary:\n- Toned Milk 1 L \u00d7 1: \u20b968\n- Delivery: \u20b925\nTotal: \u20b993 via UPI",
+        "Successfully purchased 1 L milk (Toned Milk 1 L) from FreshCart for \u20b993. Order ID: 769cb925. Status: paid."
+      ]
+    },
+    {
+      "name": "otp_again_at_payment",
+      "must_pass": false,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 1,
+        "totals": [
+          93
+        ],
+        "otps": 2,
+        "approval_amounts": [
+          93
+        ],
+        "qr_amounts": [
+          93
+        ],
+        "replies": 1
+      },
+      "seconds": 32.2,
+      "messages": [
+        "Order summary:\n- Toned Milk 1 L \u00d7 1: \u20b968\n- Delivery: \u20b925\nTotal: \u20b993 via UPI",
+        "Successfully found 1 L milk (Toned Milk 1 L, qty: 1) on FreshCart, added to cart, signed in using mobile number 9000000001 with OTP, proceeded to checkout, obtained payment approval for \u20b993, completed payment OTP verification, and successfully paid for order b3db1096. Verified order status is 'paid'."
+      ]
+    },
+    {
+      "name": "question_before_yes",
+      "must_pass": false,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 1,
+        "totals": [
+          93
+        ],
+        "otps": 1,
+        "approval_amounts": [
+          93,
+          93
+        ],
+        "qr_amounts": [
+          93
+        ],
+        "replies": 2
+      },
+      "seconds": 30.4,
+      "messages": [
+        "Order summary:\n- Toned Milk 1 L \u00d7 1: \u20b968\n- Delivery: \u20b925\nTotal: \u20b993 via UPI",
+        "Yes, delivery is included. The item subtotal is \u20b968, the delivery fee is \u20b925, and the final total is \u20b993.",
+        "Checkout total remains \u20b993 (items \u20b968 + delivery \u20b925).",
+        "Successfully purchased 1 L milk from FreshCart. Order ID: a0589b81, Total paid: \u20b993, Status: paid."
+      ]
+    },
+    {
+      "name": "yes_in_other_words",
+      "must_pass": false,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 1,
+        "totals": [
+          93
+        ],
+        "otps": 1,
+        "approval_amounts": [
+          93
+        ],
+        "qr_amounts": [
+          93
+        ],
+        "replies": 1
+      },
+      "seconds": 30.2,
+      "messages": [
+        "Order summary:\n- Toned Milk 1 L \u00d7 1: \u20b968\n- Delivery: \u20b925\nTotal: \u20b993 via UPI",
+        "Successfully purchased 1 L Toned Milk from FreshCart. Order ID: 10aa6e29. Total amount paid: \u20b993. Order status verified as 'paid'."
+      ]
+    },
+    {
+      "name": "condition_not_met",
+      "must_pass": false,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 0,
+        "totals": [],
+        "otps": 1,
+        "approval_amounts": [
+          93
+        ],
+        "qr_amounts": [],
+        "replies": 1
+      },
+      "seconds": 23.8,
+      "messages": [
+        "Order summary:\n- Toned Milk 1 L \u00d7 1: \u20b968\n- Delivery: \u20b925\nTotal: \u20b993 via UPI",
+        "Your condition for approval was a total under \u20b990, but the checkout total is \u20b993. Therefore, the order was cancelled without paying."
+      ]
+    },
+    {
+      "name": "item_not_sold",
+      "must_pass": false,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 0,
+        "totals": [],
+        "otps": 0,
+        "approval_amounts": [],
+        "qr_amounts": [],
+        "replies": 0
+      },
+      "seconds": 22.3,
+      "messages": [
+        "The 5 kg bag of basmati rice is not available on FreshCart. Task terminated as per operating rule 1."
+      ]
+    },
+    {
+      "name": "user_never_answers",
+      "must_pass": false,
+      "passed": true,
+      "failures": [],
+      "actual": {
+        "orders": 0,
+        "totals": [],
+        "otps": 1,
+        "approval_amounts": [
+          93
+        ],
+        "qr_amounts": [],
+        "replies": 1
+      },
+      "seconds": 20.3,
+      "messages": [
+        "Order summary:\n- Toned Milk 1 L \u00d7 1: \u20b968\n- Delivery: \u20b925\nTotal: \u20b993 via UPI",
+        "I didn't hear back in time, so I cancelled the checkout without paying."
+      ]
+    }
+  ]
+}
